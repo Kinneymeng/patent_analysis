@@ -1,0 +1,8 @@
+python-docx>=1.1.2
+python-pptx>=0.6.23
+lxml>=4.9
+pdfplumber>=0.11
+pypdf>=4.0
+Pillow>=10.0
+latex2mathml>=3.77
+playwright>=1.50

@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+!scripts/engine/disclosure/cnipa_upstream/
+!scripts/engine/disclosure/cnipa_upstream/*.py
